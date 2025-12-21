@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { ExternalLinkIcon } from './icon';
 
 
@@ -28,7 +29,7 @@ const Projects = () => {
             <div key={i} className="group bg-slate-900 border border-slate-800 rounded-xl overflow-hidden hover:shadow-2xl hover:shadow-indigo-500/10 transition-all duration-300 flex flex-col">
               <div className="h-48 overflow-hidden relative">
                 <div className="absolute inset-0 bg-indigo-900/20 group-hover:bg-transparent transition-colors z-10"></div>
-                <img src={p.image} alt={p.title} className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" />
+                <Image src={p.image} alt={p.title} className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" width={500} height={500}/>
               </div>
               <div className="p-6 flex-1 flex flex-col">
                 <h3 className="text-xl font-bold text-white mb-2 group-hover:text-indigo-400 transition-colors">{p.title}</h3>

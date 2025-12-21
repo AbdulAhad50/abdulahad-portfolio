@@ -17,7 +17,7 @@ const Hero = () => (
         Building digital <br className="hidden md:block" /> <span className="gradient-text">experiences that matter.</span>
       </h1>
       <p className="mt-4 max-w-2xl mx-auto text-xl text-slate-400 mb-10">
-        I'm Alex, a Senior Frontend Engineer specialized in building accessible, pixel-perfect, and performant web applications.
+        {`I'm Alex, a Senior Frontend Engineer specialized in building accessible, pixel-perfect, and performant web applications.`}
       </p>
       <div className="flex flex-col sm:flex-row gap-4 justify-center">
         <a href="#projects" className="px-8 py-3.5 rounded-lg bg-indigo-600 text-white font-medium hover:bg-indigo-700 transition-all shadow-lg shadow-indigo-500/25">View Projects</a>

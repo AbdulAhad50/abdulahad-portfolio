@@ -5,7 +5,7 @@ const Contact = () => (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       <h2 className="text-3xl font-bold text-white mb-6">Get In Touch</h2>
       <p className="text-slate-400 mb-12 max-w-xl mx-auto">
-        I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+        {`I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!`}
       </p>
 
       <div className="bg-slate-900 border border-slate-800 rounded-2xl p-8 md:p-12 shadow-2xl">
