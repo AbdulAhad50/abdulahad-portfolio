@@ -28,5 +28,16 @@ export const CodeIcon = () => (
 
 
  const icons = ()=>{ 
-  return (<div>MenuIcon, XIcon, GithubIcon, LinkedinIcon, TwitterIcon, MailIcon, ExternalLinkIcon, ChevronDownIcon, CodeIcon</div> ); };
+  return (
+  <div>
+    <MenuIcon />
+    <XIcon /> 
+    <GithubIcon />
+    <LinkedinIcon />
+    <TwitterIcon />
+    <MailIcon />
+    <ExternalLinkIcon />
+    <ChevronDownIcon />
+    <CodeIcon />
+  </div> ); };
  export default icons;
